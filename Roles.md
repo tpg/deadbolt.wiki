@@ -1,8 +1,13 @@
-Deadbolt does not support roles in the traditional sense. It does provide a simple permission groups system that just groups permissions together, which is kinda like roles, but not really. If you want to use roles with Deadbolt, then you'll need to do implement it yourself. However, doing so with Deadbolt is actually far simpler than you might think. There are two main Deadbolt features that make this real easy to do: you can manipulate and test the permissions on a group of users at the same time, and Deadbolt doesn't care what model has permissions, as long as there is a `permissions` array available.
+Deadbolt does not support roles in the traditional sense. It does provide a simple way to group permissions, which we call roles, but they're not really roles. If you want to use roles with Deadbolt, then you'll need to implement it yourself. However, doing so with Deadbolt is actually far simpler than you might think.
+
+There are two Deadbolt features that make this possible:
+
+  - you can manipulate and test the permissions on a collection of users at the same time,
+  - Deadbolt doesn't care what model you give it, as long as there is a `permissions` array available.
 
 > For this to work, you need to be using at least Deadbolt v0.3.
 
-Here's a simple example of how this could be possible:
+Here's a simple example of how this could be done:
 
 ## The `Role` model
 Create a `Role` model along with a migration table:
