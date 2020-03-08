@@ -1,4 +1,4 @@
-Deadbolt does not support roles in the traditional sense. It does provide a simple way to group permissions, which we call roles, but they're not really roles. If you want to use roles with Deadbolt, then you'll need to implement it yourself. However, doing so with Deadbolt is actually far simpler than you might think.
+Deadbolt does not support roles in the traditional sense. It does provide a simple roles system that just groups permissions tegethor. We call them roles, but they're not really. If you want to use proper roles with Deadbolt, then you'll need to implement them yourself. However, doing so with Deadbolt is actually far simpler than you might think.
 
 There are two Deadbolt features that make this possible:
 
